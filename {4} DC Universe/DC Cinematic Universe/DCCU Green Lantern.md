@@ -23,3 +23,5 @@ movie 3: hal comes back as paralax, sinestro, john full lantern mode, guy has re
 it would be cool to see what made hal go from halogram to gritty hal. maybe the 2nd is more about the murder of hal and what happened before
 
 i think his death should be weird and maybe not on his terms, unsatisfying and supernatural. hal should eventually die and i think having a proper death for him where he sacrifices his life would be great
+
+![[Pasted image 20261127023553.png|410]]
