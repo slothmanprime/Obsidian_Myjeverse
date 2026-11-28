@@ -15,13 +15,13 @@ Warworld
 
 #### Suit Concept
 
-![[Pasted image 20261124114903.png|227]]![[Pasted image 20261124113430.png|230]]![[Pasted image 20261124113358.png|232]]
-![[Pasted image 20261124113325.png|225]]![[Pasted image 20261124115214.png|247]]
+![[Superman_FelipeIlla(2).png|227]]![[Superman_LuisFilipe2.png|230]]![[Superman_LuisFilipe(1).png|232]]
+![[Superman_FelipeIlla(1).png|225]]![[Superman_FelipeIlla(3).png|247]]
 
 #### Supergirl
-![[Pasted image 20261127140051.png|294]]![[Pasted image 20261127140204.png|403]]
-![[Pasted image 20261127024132.png|370]]![[Pasted image 20261127023630.png|320]]
-![[Pasted image 20261127023715.png|308]]![[Pasted image 20261127024939.png|252]]
-![[Pasted image 20261127140439.png|323]]![[Pasted image 20261127140602.png|336]]
+![[SupergirlConcept.png|294]]![[Supergirl_FelipeIlla(1).png|403]]
+![[LukeGelfmanSupergirl.png|370]]![[LukeGelfman_Supergirl(1).png|320]]
+![[SupergirlGelfmanConcept.png|308]]![[LukeGelfmanSupergirlSketch.png|252]]
+![[Supergirl_BilquisEvely.png|323]]![[Supergirl2026.png|336]]
 
-![[Pasted image 20261127155414.png|317]]![[Pasted image 20261127145542.png|318]]
+![[Modified_LukeGelfman_Supergirl.png|317]]![[Modified_LukeGelfman_Supergirl2.png|318]]
