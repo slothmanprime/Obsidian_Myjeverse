@@ -24,4 +24,4 @@ it would be cool to see what made hal go from halogram to gritty hal. maybe the 
 
 i think his death should be weird and maybe not on his terms, unsatisfying and supernatural. hal should eventually die and i think having a proper death for him where he sacrifices his life would be great
 
-![[Pasted image 20261127023553.png|410]]
+![[Pasted image 20261127023553.png|321]]![[Pasted image 20261127160757.png|329]]
